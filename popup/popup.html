@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tab Group Extras</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Tab Group Extras</h1>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2 class="section-title">Color groups by keyword</h2>
+          <button type="button" id="save-apply" class="primary-button">Save &amp; Apply</button>
+        </div>
+        <pre id="debug-console" class="console" tabindex="0"></pre>
+        <div id="rules-form">
+          <div id="rule-rows"></div>
+          <button type="button" id="add-rule" class="secondary-button">Add another keyword</button>
+        </div>
+        <p class="hint">
+          Matching is case-insensitive and triggers when the keyword appears in a tab group name.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2 class="section-title">New tabs stay grouped</h2>
+        </div>
+        <label class="toggle-row">
+          <input type="checkbox" id="enable-group-tab" />
+          <span>Place new tabs in the active tab&#39;s group</span>
+        </label>
+        <div id="placement-card" class="placement-card">
+          <p class="hint">Choose where to position the new tab within the group.</p>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="placement" value="after" />
+              <span>After the active tab</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="placement" value="first" />
+              <span>At the start of the group</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="placement" value="last" />
+              <span>Leave it at the end</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2 class="section-title">Utilities</h2>
+          <button type="button" id="copy-names" class="ghost-button">Copy group names</button>
+        </div>
+        <div id="utilities-status" class="status-line" role="status"></div>
+        <div class="shortcuts">
+          <div><span class="badge">Alt+G</span> Create a group from the active tab/selection</div>
+          <div><span class="badge">Alt+B</span> Rename the active tab&#39;s group</div>
+        </div>
+      </section>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
